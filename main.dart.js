@@ -35590,7 +35590,7 @@ $S:2}
 A.aUh.prototype={
 $1(a){var s=A.e2().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/77e2e94772b6eb43759e34ed1ad7da4674e19cab/":s)+a},
+return(s==null?"https://www.gstatic.com/flutter-canvaskit/5a2a6a42cce67f965cf540fcecf616faca624aa1/":s)+a},
 $S:36}
 A.Ws.prototype={
 gA(a){var s=this.a

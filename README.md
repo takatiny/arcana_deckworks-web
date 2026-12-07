@@ -16,4 +16,4 @@ MTG（Magic: The Gathering）の対戦管理アプリ「Arcana Deckworks」の W
 
 ## このリポジトリについて
 
-公開用のビルド済みファイルだけを置いています。ファイルを直接編集せず、アプリのソースから `flutter build web` で作り直して置き換えてください。
+公開用のビルド済みファイルだけを置いています。ソース（takatiny/arcana_deckworks）の main に push すると、GitHub Actions が自動でビルドしてここを置き換えます。ファイルを直接編集しないでください。
