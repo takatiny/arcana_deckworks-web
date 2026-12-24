@@ -1,6 +1,6 @@
-# Arcana Deckworks（Web 版）
+# 統率ライフ（Web 版）
 
-MTG（Magic: The Gathering）の対戦管理アプリ「Arcana Deckworks」の Web 版です。
+MTG（Magic: The Gathering）の対戦管理アプリ「統率ライフ」の Web 版です。
 
 **https://takatiny.github.io/arcana_deckworks-web/**
 

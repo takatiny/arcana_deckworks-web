@@ -1,11 +1,11 @@
 {
-    "name": "Arcana Deckworks",
-    "short_name": "Arcana",
+    "name": "統率ライフ",
+    "short_name": "統率ライフ",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0E1116",
     "theme_color": "#0E1116",
-    "description": "MTG の対戦管理とカード資産管理アプリ",
+    "description": "マジック：ザ・ギャザリング用の非公式ライフカウンター",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
